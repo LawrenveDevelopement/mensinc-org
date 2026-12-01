@@ -376,10 +376,11 @@
     @media (max-width: 620px) {
       .wrap { width: min(100% - 28px, var(--max)); }
       .site-nav { padding-top: 12px; }
-      .nav-inner { align-items: center; }
+      .nav-inner { align-items: center; flex-wrap: wrap; }
       .site-logo { width: 82px; }
-      .nav-link { display: none; }
-      .nav-cta { font-size: .8rem; padding: 9px 12px; margin-left: auto; }
+      .nav-links { display: contents; }
+      .nav-link { display: inline-block; order: 5; font-size: .92rem; padding: 8px 9px; }
+      .nav-cta { order: 1; font-size: .8rem; padding: 9px 12px; margin-left: auto; }
       .nav-donate { margin-left: 6px; }
       .hero-logo { width: 100%; margin-bottom: 20px; }
       .hero { min-height: 760px; background-position: 68% center; }
@@ -1548,7 +1549,9 @@
           <div class="label">Who we are</div>
           <h2 id="about-title">Rooted in Ward 8. Built for what comes next.</h2>
           <h3>Lawrence E. Grayson Sr. — Founder &amp; President</h3>
+          <img src="/assets/lawrence-grayson-president.jpg" alt="Lawrence E. Grayson Sr., Founder and President of Mens Empowerment Network Inc." style="width:200px;max-width:55vw;border:2px solid var(--gold);border-radius:10px;display:block;margin:10px 0 14px;">
           <p class="lede">Lawrence E. Grayson Sr. is a D.C. contractor, carpenter, and lifelong Ward 8 man. He founded Mens Empowerment Network to build practical pathways for young men through mentorship, skilled trades, work, entrepreneurship, and long-term stability.</p>
+          <p style="margin-top:14px;"><a class="button button-secondary" href="/assets/lawrence-grayson-resume.pdf">View Résumé (PDF)</a></p>
         </div>
         <div class="identity-panel">
           <h3>Our leadership</h3>
