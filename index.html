@@ -105,7 +105,7 @@
     }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 22px; }
     .site-brand { display: block; flex: 0 0 auto; border-radius: 7px; overflow: hidden; box-shadow: 0 5px 18px rgba(0, 0, 0, .28); }
-    .site-logo { width: 96px; height: auto; }
+    .site-logo { width: 150px; height: auto; }
     .nav-links { display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
     .nav-link {
       color: #fffaf0; text-decoration: none; font-weight: 800; font-size: .98rem;
@@ -377,11 +377,13 @@
       .wrap { width: min(100% - 28px, var(--max)); }
       .site-nav { padding-top: 12px; }
       .nav-inner { align-items: center; flex-wrap: wrap; }
-      .site-logo { width: 82px; }
+      .site-logo { width: 118px; }
       .nav-links { display: contents; }
+      .site-brand { flex-basis: calc(100% - 72px); }
+      .lg-menu { order: 1; margin-left: auto; }
       .nav-link { display: inline-block; order: 5; font-size: .92rem; padding: 8px 9px; }
-      .nav-cta { order: 1; font-size: .8rem; padding: 9px 12px; margin-left: auto; }
-      .nav-donate { margin-left: 6px; }
+      .nav-cta { order: 2; font-size: .85rem; padding: 9px 16px; margin-left: 0; }
+      .nav-donate { margin-left: 0; }
       .hero-logo { width: 100%; margin-bottom: 20px; }
       .hero { min-height: 760px; background-position: 68% center; }
       .sponsor-spotlight .button { width: 100%; }
@@ -1131,7 +1133,6 @@
         <a class="nav-link" href="#pathway">Pathway</a>
         <a class="nav-link" href="#programs">Programs</a>
         <a class="nav-link" href="/about/">About</a> <a class="nav-link" href="/contact/">Contact</a> <a class="nav-link" href="https://docs.google.com/forms/d/e/1FAIpQLSd62Kczd6LchJ3wSLDjMXIqkcx2JDIaY8mEPIM4Eabp-Gbyug/viewform" target="_blank" rel="noopener">Interest list</a>
-        <a class="nav-cta" href="#sponsor-a-builder">Sponsor a Builder</a>
         <a class="nav-cta nav-donate" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener noreferrer">Donate</a>
       </div>
       <style>
