@@ -46,6 +46,35 @@
 </style>
 </head>
 <body>
+<div style="display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:#070707;border-bottom:2px solid #e5aa29;">
+<a href="/" style="color:#e5aa29;font-weight:bold;letter-spacing:1px;text-decoration:none;font-family:Georgia,'Times New Roman',serif;">MEN INC.</a>
+<style>
+.lg-menu{position:relative;display:inline-block}
+.lg-menu-btn{background:#102a33;border:1px solid #e5aa29;border-radius:10px;padding:9px 12px;cursor:pointer;display:flex;flex-direction:column;gap:3px}
+.lg-menu-btn span{display:block;width:24px;height:2px;background:#f2bf49;border-radius:2px}
+.lg-menu-panel{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#0b2129;border:1px solid #e5aa29;border-radius:12px;min-width:230px;z-index:999;padding:8px 0;box-shadow:0 14px 34px rgba(0,0,0,.5);text-align:left}
+.lg-menu-panel.open{display:block}
+.lg-menu-panel a{display:block;color:#fffaf0;text-decoration:none;font-family:Georgia,'Times New Roman',serif;font-size:1rem;padding:10px 20px}
+.lg-menu-panel a:hover{background:#102a33;color:#f2bf49}
+</style>
+<div class="lg-menu">
+<button class="lg-menu-btn" id="lgMenuBtn" aria-label="Menu" aria-expanded="false" aria-haspopup="true"><span></span><span></span><span></span><span></span></button>
+<div class="lg-menu-panel" id="lgMenuPanel">
+<a href="/">Home</a>
+<a href="/about/">About</a>
+<a href="/programs/">Programs</a>
+<a href="/building-fund/">Building Fund</a>
+<a href="/vehicle-donation/">Donate a Vehicle</a>
+<a href="/manifesto/">Manifesto</a>
+<a href="/contact/">Contact</a>
+<a href="/donate/">Donate</a>
+<a href="/privacy/">Privacy Policy</a>
+</div>
+</div>
+<script>
+(function(){var b=document.getElementById('lgMenuBtn'),p=document.getElementById('lgMenuPanel');if(!b||!p)return;document.addEventListener('click',function(e){if(b.contains(e.target)){p.classList.toggle('open');b.setAttribute('aria-expanded',p.classList.contains('open'));}else if(!p.contains(e.target)){p.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
+</script>
+</div>
 <div class="mast">
   <img src="/assets/img-85ff7ebfbd.jpg" alt="MEN Inc. logo">
   <div class="brand"><b>MEN INC.</b> · VEHICLE DONATION PROGRAM</div>
