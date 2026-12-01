@@ -46,8 +46,15 @@
 </style>
 </head>
 <body>
-<div style="display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:#070707;border-bottom:2px solid #e5aa29;">
-<a href="/" style="color:#e5aa29;font-weight:bold;letter-spacing:1px;text-decoration:none;font-family:Georgia,'Times New Roman',serif;">MEN INC.</a>
+<style>
+.lg-sitehdr{position:relative;background:#07131a;border-bottom:2px solid #e5aa29;padding:16px 0 20px}
+.lg-sitehdr .in{position:relative;max-width:1120px;margin:0 auto;padding:0 20px;display:flex;justify-content:center}
+.lg-sitehdr .lg-logo{width:min(640px,94vw);display:block}
+.lg-sitehdr .lg-logo img{width:100%;height:auto;display:block}
+.lg-sitehdr .lg-menu{position:absolute;right:20px;top:4px}
+@media(max-width:640px){.lg-sitehdr .lg-logo{width:min(640px,92vw)}}
+</style>
+<header class="lg-sitehdr"><div class="in"><a class="lg-logo" href="/"><img src="/assets/men-inc-logo-banner.jpg" alt="MEN Inc."></a>
 <style>
 .lg-menu{position:relative;display:inline-block}
 .lg-menu-btn{background:#102a33;border:1px solid #e5aa29;border-radius:10px;padding:9px 12px;cursor:pointer;display:flex;flex-direction:column;gap:3px}
@@ -75,11 +82,7 @@
 <script>
 (function(){var b=document.getElementById('lgMenuBtn'),p=document.getElementById('lgMenuPanel');if(!b||!p)return;document.addEventListener('click',function(e){if(b.contains(e.target)){p.classList.toggle('open');b.setAttribute('aria-expanded',p.classList.contains('open'));}else if(!p.contains(e.target)){p.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
 </script>
-</div>
-<div class="mast">
-  <img src="/assets/men-inc-logo-banner.jpg" alt="MEN Inc. logo">
-  <div class="brand"><b>MEN INC.</b> · VEHICLE DONATION PROGRAM</div>
-</div>
+</div></header>
 <div class="wrap">
   <h1 style="font-size:29px;line-height:1.25;">If you have old, used, and unwanted vehicles that&rsquo;s just in your way and taking up space, donate it to a worthy cause and help a young man get a trade today, or secure housing.</h1>
   <p class="lede">Drive mentoring &amp; skilled-trades training in our community.</p>
