@@ -39,10 +39,15 @@ footer a { color:var(--gold-light); }
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap">
-<a class="brand" href="/">MEN INC.</a>
-<div style="display:flex;gap:12px;align-items:center;">
-<a href="/donate/" style="background:var(--gold);color:#111;font-weight:bold;padding:6px 18px;border-radius:20px;text-decoration:none;">Donate</a>
+<style>
+.lg-sitehdr{position:relative;background:#07131a;border-bottom:2px solid #e5aa29;padding:16px 0 20px}
+.lg-sitehdr .in{position:relative;max-width:1120px;margin:0 auto;padding:0 20px;display:flex;justify-content:center}
+.lg-sitehdr .lg-logo{width:min(640px,94vw);display:block}
+.lg-sitehdr .lg-logo img{width:100%;height:auto;display:block}
+.lg-sitehdr .lg-menu{position:absolute;right:20px;top:4px}
+@media(max-width:640px){.lg-sitehdr .lg-logo{width:min(640px,92vw)}}
+</style>
+<header class="lg-sitehdr"><div class="in"><a class="lg-logo" href="/"><img src="/assets/men-inc-logo-banner.jpg" alt="MEN Inc."></a>
 <style>
 .lg-menu{position:relative;display:inline-block}
 .lg-menu-btn{background:#102a33;border:1px solid #e5aa29;border-radius:10px;padding:9px 12px;cursor:pointer;display:flex;flex-direction:column;gap:3px}
@@ -70,8 +75,7 @@ footer a { color:var(--gold-light); }
 <script>
 (function(){var b=document.getElementById('lgMenuBtn'),p=document.getElementById('lgMenuPanel');if(!b||!p)return;document.addEventListener('click',function(e){if(b.contains(e.target)){p.classList.toggle('open');b.setAttribute('aria-expanded',p.classList.contains('open'));}else if(!p.contains(e.target)){p.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
 </script>
-</div>
-</div></div>
+</div></header>
 <header class="page"><h1>About MEN Inc.</h1><p class="tag">Building Better Men. Stronger Families. Stronger Communities.</p></header>
 <main class="wrap">
 
