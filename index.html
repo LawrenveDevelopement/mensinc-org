@@ -103,7 +103,8 @@
       position: absolute; inset: 0 0 auto 0; z-index: 10;
       padding: 18px 0;
     }
-    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 22px; }
+    .nav-inner { display: flex; align-items: center; justify-content: center; gap: 22px; position: relative; }
+    .nav-inner .lg-menu { position: absolute; right: 0; top: 50%; transform: translateY(-50%); }
     .site-brand { display: block; flex: 0 0 auto; border-radius: 7px; overflow: hidden; box-shadow: 0 5px 18px rgba(0, 0, 0, .28); }
     .site-logo { width: 150px; height: auto; }
     .nav-links { display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
@@ -379,7 +380,7 @@
       .nav-inner { align-items: center; flex-wrap: wrap; }
       .site-logo { width: 118px; }
       .nav-links { display: contents; }
-      .site-brand { flex-basis: calc(100% - 72px); }
+      .site-brand { flex-basis: auto; }
       .lg-menu { order: 1; margin-left: auto; }
       .nav-link { display: inline-block; order: 5; font-size: .92rem; padding: 8px 9px; }
       .nav-cta { order: 2; font-size: 1.05rem; padding: 13px 26px; margin-left: 0; }
@@ -1128,9 +1129,6 @@
   <nav class="site-nav" aria-label="Primary">
     <div class="wrap nav-inner">
       <a class="site-brand" href="#main" aria-label="MEN Inc. home"><img class="site-logo" src="/assets/img-d5304b89a8.jpg" alt="Mens Empowerment Network Inc. — Mentor, Empower, Build — A Stronger Tomorrow" /></a>
-      <div class="nav-links">
-        <a class="nav-cta nav-donate" href="/donate/">Build with us</a>
-      </div>
       <style>
 .lg-menu{position:relative;display:inline-block}
 .lg-menu-btn{background:#102a33;border:1px solid #e5aa29;border-radius:10px;padding:9px 12px;cursor:pointer;display:flex;flex-direction:column;gap:3px}
