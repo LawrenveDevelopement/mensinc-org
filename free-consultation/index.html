@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Business Consultation | Mens Empowerment Network Inc.</title>
+<meta name="description" content="Free business consultation from MEN Inc. — permits, construction, formation, procurement, and home ownership in D.C., Maryland, and Virginia. The gatekeeping is over.">
+<style>
+:root { --black:#0d0d0d; --gold:#d4af37; --gold-light:#f0d878; --cream:#faf6ea; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:Georgia,'Times New Roman',serif; background:var(--black); color:var(--cream); line-height:1.7; }
+.wrap { max-width:900px; margin:0 auto; padding:0 20px; }
+.topbar { border-bottom:3px solid var(--gold); padding:16px 0; }
+.topbar .wrap { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; justify-content:space-between; }
+.brand { color:var(--gold); font-weight:bold; letter-spacing:1px; text-decoration:none; font-size:1.1rem; }
+nav.mainnav { display:flex; flex-wrap:wrap; gap:6px 16px; }
+nav.mainnav a { color:var(--cream); text-decoration:none; font-size:.98rem; }
+nav.mainnav a:hover { color:var(--gold-light); text-decoration:underline; }
+nav.mainnav a.donate { background:var(--gold); color:#111; font-weight:bold; padding:4px 16px; border-radius:20px; }
+header.page { text-align:center; padding:44px 20px 8px; }
+header.page h1 { color:var(--gold); font-size:2.2rem; margin-bottom:8px; letter-spacing:.5px; }
+header.page .tag { color:var(--gold-light); font-style:italic; font-size:1.1rem; }
+section { padding:26px 0; border-bottom:1px solid #2b2b2b; }
+section:last-of-type { border-bottom:none; }
+h2 { color:var(--gold); font-size:1.55rem; margin-bottom:14px; }
+h3 { color:var(--gold-light); margin:18px 0 6px; font-size:1.15rem; }
+p { margin-bottom:14px; }
+ul { margin:0 0 14px 22px; }
+li { margin-bottom:8px; }
+.btn { display:inline-block; background:var(--gold); color:#111; font-weight:bold; padding:12px 28px; border-radius:30px; text-decoration:none; margin:6px 8px 6px 0; }
+.btn.ghost { background:transparent; color:var(--gold); border:2px solid var(--gold); }
+.status { display:inline-block; font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:#111; background:var(--gold-light); border-radius:12px; padding:2px 10px; margin-bottom:6px; }
+.card { background:#141414; border:1px solid #3a3a3a; border-radius:10px; padding:20px; margin:16px 0; }
+.card.gold { border-color:var(--gold); }
+footer { text-align:center; padding:30px 20px 40px; font-size:.95rem; color:#c9c9c9; }
+footer a { color:var(--gold-light); }
+.small { font-size:.92rem; color:#c9c9c9; }
+</style>
+  <link rel="icon" type="image/png" href="/assets/men-inc-icon.png" />
+  <link rel="apple-touch-icon" href="/assets/men-inc-icon-180.png" />
+</head>
+<body>
+<style>
+.lg-sitehdr{position:relative;background:#07131a;border-bottom:2px solid #e5aa29;padding:16px 0 20px}
+.lg-sitehdr .in{position:relative;max-width:1120px;margin:0 auto;padding:0 20px;display:flex;justify-content:center}
+.lg-sitehdr .lg-logo{width:min(640px,94vw);display:block}
+.lg-sitehdr .lg-logo img{width:100%;height:auto;display:block}
+.lg-sitehdr .lg-menu{position:absolute;right:20px;top:4px}
+@media(max-width:640px){.lg-sitehdr .lg-logo{width:min(640px,92vw)}}
+</style>
+<header class="lg-sitehdr"><div class="in"><a class="lg-logo" href="/"><img src="/assets/men-inc-logo-banner.jpg" alt="MEN Inc."></a>
+<style>
+.lg-menu{position:relative;display:inline-block}
+.lg-menu-btn{background:#102a33;border:1px solid #e5aa29;border-radius:10px;padding:9px 12px;cursor:pointer;display:flex;flex-direction:column;gap:3px}
+.lg-menu-btn span{display:block;width:24px;height:2px;background:#f2bf49;border-radius:2px}
+.lg-menu-panel{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#0b2129;border:1px solid #e5aa29;border-radius:12px;min-width:230px;z-index:999;padding:8px 0;box-shadow:0 14px 34px rgba(0,0,0,.5);text-align:left}
+.lg-menu-panel.open{display:block}
+.lg-menu-panel a{display:block;color:#fffaf0;text-decoration:none;font-family:Georgia,'Times New Roman',serif;font-size:1rem;padding:10px 20px}
+.lg-menu-panel a:hover{background:#102a33;color:#f2bf49}
+</style>
+<div class="lg-menu">
+<button class="lg-menu-btn" id="lgMenuBtn" aria-label="Menu" aria-expanded="false" aria-haspopup="true"><span></span><span></span><span></span><span></span></button>
+<div class="lg-menu-panel" id="lgMenuPanel">
+<a href="/">Home</a>
+<a href="/about/">About</a>
+<a href="/programs/">Programs</a>
+<a href="/campaigns/">Campaigns</a>
+<a href="/building-fund/">Building Fund</a>
+<a href="/vehicle-donation/">Donate a Vehicle</a>
+<a href="/manifesto/">Manifesto</a>
+<a href="/free-consultation/">Free Consultation</a>
+<a href="/contact/">Contact</a>
+<a href="/donate/">Donate</a>
+<a href="/privacy/">Privacy Policy</a>
+</div>
+</div>
+<script>
+(function(){var b=document.getElementById('lgMenuBtn'),p=document.getElementById('lgMenuPanel');if(!b||!p)return;document.addEventListener('click',function(e){if(b.contains(e.target)){p.classList.toggle('open');b.setAttribute('aria-expanded',p.classList.contains('open'));}else if(!p.contains(e.target)){p.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
+</script>
+</div></header>
+<header class="page"><h1>Free Business Consultation</h1><p class="tag">The gatekeeping is over. Open the gates. Let everybody eat.</p></header>
+<main class="wrap">
+
+<section>
+<p style="text-align:center"><img src="/assets/consultation/got-an-idea-poster.jpg" alt="Got an idea? Let MEN Inc. help you get started. Free guidance — start a business or start a 501(c)(3). The gatekeeping is over. Open the gates. Let everybody eat." style="width:100%;max-width:640px;height:auto;border-radius:14px"></p>
+<h2>MEN Inc. Is Giving the Game Away for Free.</h2>
+<p>If you got a business idea but didn&rsquo;t know how to get started, let MEN show you how. Got another idea &mdash; want to change the world but don&rsquo;t know how to start a 501(c)(3)? Let MEN Inc. walk you through the simple process &mdash; for free.</p>
+<p>Don&rsquo;t let these people overcharge you with outrageous fees and exorbitant prices for something MEN Inc. will show you how to do for free. The gatekeeping is over. Now it&rsquo;s time to open the gates &mdash; and let everybody eat.</p>
+<p><a class="btn" href="tel:+12029469600">Call (202) 946-9600</a> <a class="btn ghost" href="mailto:info@mensinc.org">info@mensinc.org</a></p>
+</section>
+
+<section>
+<h2>How a Call Works</h2>
+<p>Free, no sign-up, no catch. For men, women, and anybody.</p>
+<ul>
+<li><strong>1. Call.</strong> Call (202) 946-9600 and say what you&rsquo;re trying to do.</li>
+<li><strong>2. Talk.</strong> Talk to someone who has actually done it &mdash; built a business from zero, pulled permits, won government work.</li>
+<li><strong>3. Leave with real next steps.</strong> The forms, the offices, the order to do them in &mdash; plain language, no jargon.</li>
+</ul>
+</section>
+
+<section>
+<h2>What You Can Call About</h2>
+<div class="card"><h3>Permits</h3><p>What permit your job actually needs, which office issues it, and what to have in hand before you apply &mdash; in D.C., Maryland, and Virginia.</p></div>
+<div class="card"><h3>Construction Questions</h3><p>Straight answers from a licensed general contractor and master carpenter: scope, sequencing, materials, and what a job should really cost.</p></div>
+<div class="card"><h3>Business Formation</h3><p>Pick the right entity, register it, get your EIN, and set up the basics &mdash; the steps to turn your idea into a real, legal business.</p></div>
+<div class="card"><h3>Procurement &amp; Government Contracts</h3><p>How to get registered, what certifications matter (CBE, DBE, MBE), how to read a solicitation, and how to put together a bid that gets read.</p></div>
+<div class="card"><h3>Home Ownership &amp; Buying Houses</h3><p>What to check before you buy, how to read a house like a builder reads one, and the order of operations from offer to keys.</p></div>
+</section>
+
+<section>
+<h2>From Idea to Income: Three Steps</h2>
+<p><strong>Form it</strong> &mdash; entity, EIN, registration. <strong>License it</strong> &mdash; what D.C., Maryland, and Virginia each require for your trade, so you can work legally in all three jurisdictions. <strong>Win work</strong> &mdash; SAM.gov, CBE/DBE/MBE, D.C. PASS, and bid readiness, so you&rsquo;re professional-ready for government contracts.</p>
+<p class="small">Licensing rules are different in every jurisdiction and every trade. MEN Inc. shows you the path and the paperwork &mdash; the license itself is issued by the jurisdiction, not by MEN Inc., so no outcome is guaranteed.</p>
+</section>
+
+<section>
+<h2>Starting a Nonprofit? That Lane Is Free Too.</h2>
+<p>Want to change the world with a 501(c)(3)? MEN Inc. walks you through the simple formation process for free &mdash; the same steps MEN Inc. itself took to become an IRS-recognized 501(c)(3) charitable organization.</p>
+<div class="card gold"><span class="status">Separate Program</span><h3>$1,000 Nonprofit Formation Grant</h3><p>MEN Inc. also runs a $1,000 formation grant for people starting nonprofits &mdash; verified formation assistance paid directly to agencies and vendors, not a lump-sum check. The first cycle opens when the first $1,250 in funding lands. The free guidance on this page is available now, whether or not the grant cycle is open.</p></div>
+</section>
+
+<section>
+<h2>Start Now</h2>
+<p>One call. Real answers. Free.</p>
+<p><a class="btn" href="tel:+12029469600">Call (202) 946-9600</a> <a class="btn ghost" href="/contact/">Contact us</a></p>
+<p class="small">Guidance and mentorship from experience &mdash; not a law firm, not a CPA, not a realtor. MEN Inc. is a 501(c)(3) charitable organization. This is MEN Inc.&rsquo;s program; it is not a service sold by any for-profit business.</p>
+</section>
+
+</main>
+<footer>
+<p><strong style="color:#d4af37;">Mens Empowerment Network Inc.</strong> &middot; A 501(c)(3) charitable organization &middot; EIN: 87-1036977</p>
+<p>1629 K Street NW, Suite 300, Washington, DC 20006 &middot; <a href="mailto:info@mensinc.org">info@mensinc.org</a> &middot; (202) 946-9600</p>
+<p><a href="/about/">About</a> &middot; <a href="/programs/">Programs</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/donate/">Donate</a> &middot; <a href="/building-fund/">Building Fund</a> &middot; <a href="/vehicle-donation/">Donate a Vehicle</a> &middot; <a href="/manifesto/">Manifesto</a> &middot; <a href="/free-consultation/">Free Consultation</a> &middot; <a href="/privacy/">Privacy Policy</a></p>
+</footer>
+
+<style>
+.men-chat-btn{position:fixed;right:18px;bottom:18px;z-index:9999;display:inline-flex;align-items:center;gap:9px;background:#e5aa29;color:#071b22;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:15px;line-height:1;padding:12px 18px 12px 14px;border-radius:999px;text-decoration:none;box-shadow:0 6px 22px rgba(0,0,0,.35);border:2px solid #071b22}
+.men-chat-btn:hover{background:#f2bf49;color:#071b22}
+.men-chat-btn svg{width:22px;height:22px;flex:0 0 auto;fill:#071b22}
+@media (max-width:560px){.men-chat-btn{right:12px;bottom:12px;padding:11px 15px 11px 12px;font-size:14px}}
+</style>
+<a class="men-chat-btn" href="https://m.me/61595077410564" target="_blank" rel="noopener" aria-label="Chat with MEN Inc. on Messenger"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.001 11.639C.001 4.949 5.241 0 12.001 0S24 4.95 24 11.639c0 6.689-5.24 11.638-12 11.638-1.21 0-2.38-.16-3.47-.46a.96.96 0 00-.64.05l-2.39 1.05a.96.96 0 01-1.35-.85l-.07-2.14a.97.97 0 00-.32-.68A11.39 11.389 0 01.002 11.64zm8.32-2.19l-3.52 5.6c-.35.53.32 1.139.82.75l3.79-2.87c.26-.2.6-.2.87 0l2.8 2.1c.84.63 2.04.4 2.6-.48l3.52-5.6c.35-.53-.32-1.13-.82-.75l-3.79 2.87c-.25.2-.6.2-.86 0l-2.8-2.1a1.8 1.8 0 00-2.61.48z"/></svg>Chat with us</a>
+</body>
+</html>
