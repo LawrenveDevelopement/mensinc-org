@@ -105,18 +105,18 @@ ul.clean{padding-left:20px} ul.clean li{margin-bottom:8px}
 .plans{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 @media(max-width:760px){ .plans{grid-template-columns:1fr} }
 </style>
-<style id="lg-center-all-text">body,body *{text-align:center !important} input,textarea,select{text-align:center !important} .btn{margin-left:auto !important;margin-right:auto !important} .cta-row{justify-content:center !important;align-items:center !important}</style>
+<style id="lg-center-all-text">body,body *{text-align:center !important} input,textarea,select{text-align:center !important} .btn{margin-left:auto !important;margin-right:auto !important} .cta-row{justify-content:center !important;align-items:center !important} header.site .topbar{flex-direction:column !important;justify-content:center !important} header.site nav.main{margin-left:0 !important;justify-content:center !important}</style>
 </head>
 <body>
 <header class="site">
   <div class="wrap topbar">
-    <a class="brand" href="#home" data-nav="home" style="display:flex;align-items:center;gap:11px"><img src="assets/men-inc-icon.png" alt="MEN Inc. logo" style="height:44px;width:44px;border-radius:50%;flex:none"><span>MEN INC.<small>Mens Empowerment Network</small></span></a>
+    <a class="brand" href="#about" data-nav="about" style="display:flex;align-items:center;gap:11px"><img src="assets/men-inc-icon.png" alt="MEN Inc. logo" style="height:44px;width:44px;border-radius:50%;flex:none"><span>MEN INC.<small>Mens Empowerment Network</small></span></a>
     <nav class="main" aria-label="Main">
+      <a href="#about" data-nav="about">About</a>
       <a href="#home" data-nav="home">Home</a>
       <a href="#housing" data-nav="housing"><span class="housing-long">Transitional Housing</span><span class="housing-short">Housing</span></a>
       <a href="#programs" data-nav="programs">Our Programs</a>
       <a href="#vision" data-nav="vision">Our Vision</a>
-      <a href="#about" data-nav="about">About</a>
       <a href="#donate" data-nav="donate" class="donate">Donate</a>
     </nav>
   </div>
@@ -619,11 +619,11 @@ ul.clean{padding-left:20px} ul.clean li{margin-bottom:8px}
       </div>
       <div>
         <h4>Pages</h4>
+        <a href="#about" data-nav="about">About</a>
         <a href="#home" data-nav="home">Home</a>
         <a href="#housing" data-nav="housing">Transitional Housing</a>
         <a href="#programs" data-nav="programs">Our Programs</a>
         <a href="#vision" data-nav="vision">Our Vision</a>
-        <a href="#about" data-nav="about">About</a>
         <a href="#privacy" data-nav="privacy">Privacy Policy</a>
       </div>
       <div>
@@ -656,7 +656,7 @@ function showPage(id){
   }
   window.scrollTo(0,0);
 }
-function route(){ showPage((location.hash||'#home').slice(1)); }
+function route(){ var h=(location.hash||'').slice(1); showPage(h?h:'about'); }
 window.addEventListener('hashchange', route);
 document.addEventListener('click', function(e){
   var a = e.target.closest ? e.target.closest('a[data-nav]') : null;
