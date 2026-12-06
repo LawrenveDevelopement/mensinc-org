@@ -6,43 +6,36 @@
 <title>Donate a Vehicle — MEN Inc. | Mens Empowerment Network Inc.</title>
 <meta name="description" content="Donate your car, truck, or van to Mens Empowerment Network Inc. We accept vehicles with a title, running or not. Your vehicle drives mentoring and skilled-trades training in Washington, DC.">
 <style>
-  body { margin:0; font-family: Georgia, 'Times New Roman', serif; background:#171310; color:#f5ecd7; }
-  .mast { background:#171310; text-align:center; padding:16px 12px 10px 12px; border-bottom:5px solid #e5aa29; }
-  .mast img { width:340px; max-width:80vw; }
-  .mast .brand { color:#f2bf49; font-family:Helvetica, Arial, sans-serif; letter-spacing:3px; font-size:13px; margin-top:8px; }
-  .mast .brand b { color:#fff; }
-  .mast .donate-row { margin-top:12px; }
-  .wrap { max-width:880px; margin:0 auto; padding:0 18px; }
-  h1 { font-size:38px; line-height:1.08; text-align:center; margin:30px 0 6px 0; }
-  h1 .gold { color:#f2bf49; }
-  .lede { text-align:center; font-size:19px; font-style:italic; margin:4px 0 18px 0; }
-  .poster { display:block; margin:0 auto; max-width:560px; width:100%; border:3px solid #e5aa29; }
-  .cta { text-align:center; margin:22px 0 6px 0; font-family:Helvetica, Arial, sans-serif; }
-  .btn { display:inline-block; background:#e5aa29; color:#070707; font-weight:bold; text-decoration:none; padding:13px 22px; margin:4px; border-radius:4px; font-size:16px; }
-  .btn.dark { background:#171310; color:#f2bf49; border:2px solid #e5aa29; }
-  h2 { font-size:26px; border-bottom:3px solid #e5aa29; padding-bottom:5px; margin:38px 0 12px 0; }
-  p, li { font-size:16.5px; line-height:1.55; }
-  .cards { display:flex; gap:14px; flex-wrap:wrap; }
-  .card { flex:1 1 220px; background:#171310; border:1.5px solid #e5aa29; border-top:6px solid #e5aa29; padding:14px 16px; }
-  .card h3 { margin:2px 0 6px 0; font-size:18px; }
-  .card p { font-size:15px; margin:0; }
-  .steps { counter-reset:step; list-style:none; padding:0; }
-  .steps li { counter-increment:step; padding:8px 0 8px 52px; position:relative; }
-  .steps li::before { content:counter(step); position:absolute; left:0; top:4px; width:36px; height:36px; background:#171310; border:1.5px solid #e5aa29; color:#f2bf49; border-radius:50%; text-align:center; line-height:36px; font-family:Helvetica, Arial, sans-serif; font-weight:bold; }
-  .taxbox { background:#171310; border:2px solid #e5aa29; padding:16px 20px; }
-  .taxbox .fine { font-size:13.5px; font-style:italic; color:#cbbd9a; }
-  .titlerule { background:#171310; border-left:5px solid #e5aa29; padding:10px 14px; font-size:15.5px; margin:0 0 14px 0; }
-  form { background:#171310; border:1.5px solid #e5aa29; padding:18px 20px; font-family:Helvetica, Arial, sans-serif; }
-  form label { display:block; font-size:13px; font-weight:bold; letter-spacing:.6px; margin:12px 0 4px 0; color:#f2bf49; }
-  form input, form select, form textarea { width:100%; padding:9px; font-size:15px; border:1px solid #8a7a4d; background:#171310; color:#f5ecd7; border-radius:3px; font-family:Helvetica, Arial, sans-serif; box-sizing:border-box; }
-  form button { margin-top:16px; background:#e5aa29; border:none; color:#070707; font-weight:bold; font-size:16px; padding:12px 22px; border-radius:4px; cursor:pointer; }
-  #notitle { display:none; background:#171310; border-left:5px solid #e5aa29; padding:10px 14px; font-size:14.5px; margin-top:12px; }
-  .faq h3 { margin:16px 0 4px 0; font-size:18px; }
-  .faq p { margin:0 0 6px 0; }
-  .foot { background:#171310; color:#fffaf0; text-align:center; padding:22px 14px 26px 14px; margin-top:44px; border-top:5px solid #e5aa29; }
-  .foot .slogan { color:#f2bf49; font-family:Helvetica, Arial, sans-serif; font-weight:bold; letter-spacing:1.6px; font-size:14px; line-height:1.7; }
-  .foot .small { font-size:12.5px; color:#cbb26a; margin-top:6px; font-family:Helvetica, Arial, sans-serif; }
-  .foot a { color:#f2bf49; }
+:root { --black:#171310; --gold:#d4af37; --gold-light:#f0d878; --cream:#faf6ea; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:Georgia,'Times New Roman',serif; background:var(--black); color:var(--cream); line-height:1.7; }
+.wrap { max-width:900px; margin:0 auto; padding:0 20px; }
+.topbar { border-bottom:3px solid var(--gold); padding:16px 0; }
+.topbar .wrap { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; justify-content:space-between; }
+.brand { color:var(--gold); font-weight:bold; letter-spacing:1px; text-decoration:none; font-size:1.1rem; }
+nav.mainnav { display:flex; flex-wrap:wrap; gap:6px 16px; }
+nav.mainnav a { color:var(--cream); text-decoration:none; font-size:.98rem; }
+nav.mainnav a:hover { color:var(--gold-light); text-decoration:underline; }
+nav.mainnav a.donate { background:var(--gold); color:#111; font-weight:bold; padding:4px 16px; border-radius:20px; }
+header.page { text-align:center; padding:44px 20px 8px; }
+header.page h1 { color:var(--gold); font-size:2.2rem; margin-bottom:8px; letter-spacing:.5px; }
+header.page .tag { color:var(--gold-light); font-style:italic; font-size:1.1rem; }
+section { padding:26px 0; border-bottom:1px solid #2b2b2b; }
+section:last-of-type { border-bottom:none; }
+h2 { color:var(--gold); font-size:1.55rem; margin-bottom:14px; }
+h3 { color:var(--gold-light); margin:18px 0 6px; font-size:1.15rem; }
+p { margin-bottom:14px; }
+ul { margin:0 0 14px 22px; }
+li { margin-bottom:8px; }
+.btn { display:inline-block; background:var(--gold); color:#111; font-weight:bold; padding:12px 28px; border-radius:30px; text-decoration:none; margin:6px 8px 6px 0; }
+.btn.ghost { background:transparent; color:var(--gold); border:2px solid var(--gold); }
+.status { display:inline-block; font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:#111; background:var(--gold-light); border-radius:12px; padding:2px 10px; margin-bottom:6px; }
+.card { background:#171310; border:1px solid #3a3a3a; border-radius:10px; padding:20px; margin:16px 0; }
+.card.gold { border-color:var(--gold); }
+.founder-photo { width:220px; max-width:60vw; border:2px solid var(--gold); border-radius:10px; display:block; margin:6px 0 14px; }
+footer { text-align:center; padding:30px 20px 40px; font-size:.95rem; color:#c9c9c9; }
+footer a { color:var(--gold-light); }
+.small { font-size:.92rem; color:#c9c9c9; }
 html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
 </style>
   <link rel="icon" type="image/png" href="/assets/men-inc-icon.png" />
@@ -50,14 +43,6 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
 <style id="lg-center-all-text">body,body *{text-align:center !important} input,textarea,select{text-align:center !important} .btn{margin-left:auto !important;margin-right:auto !important} .cta-row{justify-content:center !important;align-items:center !important}</style>
 </head>
 <body>
-<style>
-.lg-sitehdr{position:relative;background:#171310;border-bottom:2px solid #e5aa29;padding:0}
-.lg-sitehdr .in{position:relative;max-width:none;margin:0;padding:0;display:flex;justify-content:center}
-.lg-sitehdr .lg-logo{width:100%;display:block}
-.lg-sitehdr .lg-logo img{width:100%;height:auto;display:block}
-.lg-sitehdr .lg-menu{position:absolute;right:20px;top:4px}
-@media(max-width:640px){.lg-sitehdr .lg-logo{width:100%}}
-</style>
 <header class="lg-sitehdr"><div class="in"><a class="lg-logo" href="/"><img src="/assets/men-inc-logo-banner.jpg" alt="MEN Inc."></a>
 <style>
 .lg-menu{position:absolute;right:14px;top:10px;z-index:1000}
@@ -92,64 +77,64 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
 (function(){var b=document.getElementById('lgMenuBtn'),p=document.getElementById('lgMenuPanel');if(!b||!p)return;document.addEventListener('click',function(e){if(b.contains(e.target)){p.classList.toggle('open');b.setAttribute('aria-expanded',p.classList.contains('open'));}else if(!p.contains(e.target)){p.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
 </script>
 </div></header>
-<div class="wrap">
-  <h1 style="font-size:29px;line-height:1.25;">If you have old, used, and unwanted vehicles that&rsquo;s just in your way and taking up space, donate it to a worthy cause and help a young man get a trade today, or secure housing.</h1>
-  <p class="lede">Drive mentoring &amp; skilled-trades training in our community.</p>
-  <a href="https://forms.gle/Ti5XbHcpzc3xf9av9" target="_blank" rel="noopener"></a><img loading="lazy" decoding="async" class="poster" src="/assets/img-54bb01d1d9.jpg" alt="MEN Inc. mentor handing vehicle keys to students">
-  <div class="cta">
-    <a class="btn" href="tel:+12029469600">CALL (202) 946-9600</a>
-    <a class="btn dark" href="https://forms.gle/Ti5XbHcpzc3xf9av9" target="_blank" rel="noopener">REGISTER YOUR VEHICLE</a>
-  </div>
-
-  <h2>What Your Vehicle Does Here</h2>
-  <div class="cards">
-    <div class="card"><h3>Transport</h3><p>Your vehicle will carry students, tools, and materials to class and to real work across Washington, DC.</p></div>
-    <div class="card"><h3>Hands-On Learning</h3><p>Vehicles support the day-to-day work of our carpentry and workforce programs — showing up is half the trade.</p></div>
-    <div class="card"><h3>Mentoring &amp; Opportunity</h3><p>Kept, put to work, or sold to fund the mission — every donated vehicle fuels mentoring for young men building a second story.</p></div>
-  </div>
-
-  <h2>How It Works</h2>
-  <ol class="steps">
-    <li><b>Register your vehicle.</b> Use the form below or call (202) 946-9600. Running or not — tell us what you have.</li>
-    <li><b>We review and accept.</b> We look at every vehicle before accepting it. <b>We can only accept vehicles with a title — no title, no transfer, no exceptions</b> — and any lien must be released first.</li>
-    <li><b>You get your paperwork.</b> For a vehicle worth more than $500, you receive IRS Form 1098-C — the official record of your donation — within 30 days, along with our thank-you letter.</li>
-  </ol>
-
-  <h2>Tax Benefits — The Honest Version</h2>
-  <div class="taxbox">
-    <p>A qualifying vehicle donation may reduce your taxable income if you itemize. What you can deduct follows IRS rules and depends on what happens to the vehicle:</p>
-    <ul>
-      <li>If we <b>sell</b> the vehicle without using or improving it, your deduction is the <b>actual sale price</b>.</li>
-      <li>If we <b>use it in our programs</b>, <b>materially improve it</b>, or <b>pass it to a person in need</b> below market value as part of our mission, your deduction is its <b>fair market value</b> on the day you donate it.</li>
-    </ul>
-    <p class="fine">Consult your tax adviser before claiming a deduction. No deduction amount is guaranteed.</p>
-  </div>
-
-  <h2 id="register">Register Your Vehicle</h2>
-  <p class="titlerule"><b>Title required:</b> MEN Inc. can only accept vehicles with a title. If you do not have the title, we cannot accept the vehicle.</p>
-  <p style="text-align:center;margin:26px 0 6px"><a class="btn" href="https://forms.gle/Ti5XbHcpzc3xf9av9" target="_blank" rel="noopener" style="font-size:19px;padding:16px 34px">REGISTER YOUR VEHICLE — START THE INTAKE FORM</a></p>
-    <p style="font-size:13px;color:#555;text-align:center">The intake form takes about two minutes. Prefer to talk? Call <a href="tel:+12029469600">(202) 946-9600</a>.</p>
-
-  <div class="faq">
-    <h2>Questions</h2>
-    <h3>Does the vehicle have to run?</h3>
-    <p>No. Running or not, we will review it. Some vehicles serve the mission by being sold to fund the programs.</p>
-    <h3>What if I don't have the title?</h3>
-    <p>We can only accept vehicles with a title. Without it, we cannot transfer or accept the vehicle. If your title is lost, your state motor vehicle office can issue a replacement — once you have it in hand, register here and we will be glad to review your vehicle.</p>
-    <h3>How do I prove my donation at tax time?</h3>
-    <p>We provide IRS Form 1098-C within 30 days for any vehicle worth more than $500, and a thank-you letter for your records. Keep both with your tax papers.</p>
-    <h3>Can MEN Inc. decline a vehicle?</h3>
-    <p>Yes — acceptance follows review. If a vehicle would cost more to keep than it can give, we will tell you honestly before anything is signed.</p>
-  </div>
+<header class="page"><h1>Donate a Vehicle</h1><p class="tag">Building Better Men. Stronger Families. Stronger Communities.</p></header>
+<main class="wrap">
+<section>
+<p><strong>If you have old, used, and unwanted vehicles that&rsquo;s just in your way and taking up space, donate it to a worthy cause and help a young man get a trade today, or secure housing.</strong></p>
+<p>Drive mentoring &amp; skilled-trades training in our community.</p>
+<img loading="lazy" decoding="async" src="/assets/img-54bb01d1d9.jpg" alt="MEN Inc. mentor handing vehicle keys to students" style="display:block;margin:14px auto;max-width:560px;width:100%;border:3px solid var(--gold);border-radius:10px">
+<p><a class="btn" href="tel:+12029469600">Call (202) 946-9600</a> <a class="btn ghost" href="https://forms.gle/Ti5XbHcpzc3xf9av9" target="_blank" rel="noopener">Register Your Vehicle</a></p>
+</section>
+<section>
+<h2>What Your Vehicle Does Here</h2>
+<div class="card"><h3>Transport</h3><p>Your vehicle will carry students, tools, and materials to class and to real work across Washington, DC.</p></div>
+<div class="card"><h3>Hands-On Learning</h3><p>Vehicles support the day-to-day work of our carpentry and workforce programs — showing up is half the trade.</p></div>
+<div class="card"><h3>Mentoring &amp; Opportunity</h3><p>Kept, put to work, or sold to fund the mission — every donated vehicle fuels mentoring for young men building a second story.</p></div>
+</section>
+<section>
+<h2>How It Works</h2>
+<ol style="margin:0 0 14px 22px">
+<li style="margin-bottom:8px"><b>Register your vehicle.</b> Use the form below or call (202) 946-9600. Running or not — tell us what you have.</li>
+<li style="margin-bottom:8px"><b>We review and accept.</b> We look at every vehicle before accepting it. <b>We can only accept vehicles with a title — no title, no transfer, no exceptions</b> — and any lien must be released first.</li>
+<li style="margin-bottom:8px"><b>You get your paperwork.</b> For a vehicle worth more than $500, you receive IRS Form 1098-C — the official record of your donation — within 30 days, along with our thank-you letter.</li>
+</ol>
+</section>
+<section>
+<h2>Tax Benefits — The Honest Version</h2>
+<div class="card gold">
+<p>A qualifying vehicle donation may reduce your taxable income if you itemize. What you can deduct follows IRS rules and depends on what happens to the vehicle:</p>
+<ul>
+<li>If we <b>sell</b> the vehicle without using or improving it, your deduction is the <b>actual sale price</b>.</li>
+<li>If we <b>use it in our programs</b>, <b>materially improve it</b>, or <b>pass it to a person in need</b> below market value as part of our mission, your deduction is its <b>fair market value</b> on the day you donate it.</li>
+</ul>
+<p class="small"><i>Consult your tax adviser before claiming a deduction. No deduction amount is guaranteed.</i></p>
 </div>
-<div class="foot">
-  <div class="slogan">BUILDING BETTER MEN. STRONGER FAMILIES. STRONGER COMMUNITIES.</div>
-  <div class="small">Mens Empowerment Network Inc. · A 501(c)(3) charitable organization · Washington, DC &middot; Donations are tax-deductible to the extent allowed by law.<br>
-  <a href="/">mensinc.org</a> · <a href="/manifesto/">The Manifesto</a> · <a href="tel:+12029469600">(202) 946-9600</a> · <a href="mailto:info@mensinc.org">info@mensinc.org</a></div>
-<div class="footer-links" style="margin-top:10px;line-height:2;"><a href="/about/">About</a> &middot; <a href="/programs/">Programs</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/donate/">Donate</a> &middot; <a href="/building-fund/">Building Fund</a> &middot; <a href="/vehicle-donation/">Donate a Vehicle</a> &middot; <a href="/manifesto/">Manifesto</a> &middot; <a href="/privacy/">Privacy Policy</a></div>
-</div>
-
-<div style="text-align:center;margin:28px 0 34px 0;"><a class="btn nav-donate" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener noreferrer">Donate</a></div>
+</section>
+<section id="register">
+<h2>Register Your Vehicle</h2>
+<div class="card gold"><p><b>Title required:</b> MEN Inc. can only accept vehicles with a title. If you do not have the title, we cannot accept the vehicle.</p></div>
+<p><a class="btn" href="https://forms.gle/Ti5XbHcpzc3xf9av9" target="_blank" rel="noopener">Register Your Vehicle — Start the Intake Form</a></p>
+<p class="small">The intake form takes about two minutes. Prefer to talk? Call <a href="tel:+12029469600">(202) 946-9600</a>.</p>
+</section>
+<section>
+<h2>Questions</h2>
+<h3>Does the vehicle have to run?</h3>
+<p>No. Running or not, we will review it. Some vehicles serve the mission by being sold to fund the programs.</p>
+<h3>What if I don't have the title?</h3>
+<p>We can only accept vehicles with a title. Without it, we cannot transfer or accept the vehicle. If your title is lost, your state motor vehicle office can issue a replacement — once you have it in hand, register here and we will be glad to review your vehicle.</p>
+<h3>How do I prove my donation at tax time?</h3>
+<p>We provide IRS Form 1098-C within 30 days for any vehicle worth more than $500, and a thank-you letter for your records. Keep both with your tax papers.</p>
+<h3>Can MEN Inc. decline a vehicle?</h3>
+<p>Yes — acceptance follows review. If a vehicle would cost more to keep than it can give, we will tell you honestly before anything is signed.</p>
+</section>
+</main>
+<style>.lg-support-sa{border-top:2px solid #e5aa29;border-bottom:2px solid #e5aa29;background:#171310;padding:34px 20px;text-align:center}.lg-support-sa h2{color:#d4af37;margin:0 0 10px}.lg-support-sa p{margin:0 auto 14px;max-width:720px;color:#f7ead2}</style>
+<section class="lg-support-sa"><h2>Consider Supporting MEN Inc.</h2><p>MEN Inc. is a 501(c)(3) charitable organization. Your support helps put a home first, a trade in hand, and a mentor in the corner of the men we serve.</p><p style="margin-bottom:0"><a class="btn" href="/campaigns/">See Our Campaigns</a> <a class="btn ghost" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener">Donate</a></p></section>
+<footer>
+<p><strong style="color:#d4af37;">Mens Empowerment Network Inc.</strong> &middot; A 501(c)(3) charitable organization</p>
+<p>Washington, D.C. &middot; <a href="mailto:info@mensinc.org">info@mensinc.org</a> &middot; (202) 946-9600</p>
+<p><a href="/about/">About</a> &middot; <a href="/programs/">Programs</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/donate/">Donate</a> &middot; <a href="/building-fund/">Building Fund</a> &middot; <a href="/vehicle-donation/">Donate a Vehicle</a> &middot; <a href="/manifesto/">Manifesto</a> &middot; <a href="/privacy/">Privacy Policy</a></p>
+</footer>
 
 <style>
 .men-chat-btn{position:fixed;right:18px;bottom:18px;z-index:9999;display:inline-flex;align-items:center;gap:9px;background:#e5aa29;color:#071b22;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:15px;line-height:1;padding:12px 18px 12px 14px;border-radius:999px;text-decoration:none;box-shadow:0 6px 22px rgba(0,0,0,.35);border:2px solid #071b22}
@@ -158,7 +143,5 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
 @media (max-width:560px){.men-chat-btn{right:12px;bottom:12px;padding:11px 15px 11px 12px;font-size:14px}}
 </style>
 <a class="men-chat-btn" href="https://m.me/61595077410564" target="_blank" rel="noopener" aria-label="Chat with MEN Inc. on Messenger"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.001 11.639C.001 4.949 5.241 0 12.001 0S24 4.95 24 11.639c0 6.689-5.24 11.638-12 11.638-1.21 0-2.38-.16-3.47-.46a.96.96 0 00-.64.05l-2.39 1.05a.96.96 0 01-1.35-.85l-.07-2.14a.97.97 0 00-.32-.68A11.39 11.389 0 01.002 11.64zm8.32-2.19l-3.52 5.6c-.35.53.32 1.139.82.75l3.79-2.87c.26-.2.6-.2.87 0l2.8 2.1c.84.63 2.04.4 2.6-.48l3.52-5.6c.35-.53-.32-1.13-.82-.75l-3.79 2.87c-.25.2-.6.2-.86 0l-2.8-2.1a1.8 1.8 0 00-2.61.48z"/></svg>Chat with us</a>
-<style>.lg-support-sa{border-top:2px solid #e5aa29;border-bottom:2px solid #e5aa29;background:#171310;padding:34px 20px;text-align:center}.lg-support-sa h2{color:#d4af37;margin:0 0 10px}.lg-support-sa p{margin:0 auto 14px;max-width:720px;color:#f7ead2}</style>
-<section class="lg-support-sa"><h2>Consider Supporting MEN Inc.</h2><p>MEN Inc. is a 501(c)(3) charitable organization. Your support helps put a home first, a trade in hand, and a mentor in the corner of the men we serve.</p><p style="margin-bottom:0"><a class="btn" href="/campaigns/">See Our Campaigns</a> <a class="btn ghost" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener">Donate</a></p></section>
 </body>
 </html>
