@@ -110,7 +110,7 @@ ul.clean{padding-left:20px} ul.clean li{margin-bottom:8px}
 <body>
 <header class="site">
   <div class="wrap topbar">
-    <a class="brand" href="#about" data-nav="about" style="display:flex;align-items:center;gap:11px"><img src="assets/men-inc-icon.png" alt="MEN Inc. logo" style="height:44px;width:44px;border-radius:50%;flex:none"><span>MEN INC.<small>Mens Empowerment Network</small></span></a>
+    <a class="brand" href="#home" data-nav="home" style="display:flex;align-items:center;gap:11px"><img src="assets/men-inc-icon.png" alt="MEN Inc. logo" style="height:44px;width:44px;border-radius:50%;flex:none"><span>MEN INC.<small>Mens Empowerment Network</small></span></a>
     <nav class="main" aria-label="Main">
       <a href="#about" data-nav="about">About</a>
       <a href="#home" data-nav="home">Home</a>
@@ -656,7 +656,7 @@ function showPage(id){
   }
   window.scrollTo(0,0);
 }
-function route(){ var h=(location.hash||'').slice(1); showPage(h?h:'about'); }
+function route(){ var h=(location.hash||'').slice(1); showPage(h?h:'home'); }
 window.addEventListener('hashchange', route);
 document.addEventListener('click', function(e){
   var a = e.target.closest ? e.target.closest('a[data-nav]') : null;
