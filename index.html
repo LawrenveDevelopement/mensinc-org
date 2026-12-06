@@ -13,7 +13,7 @@
   --card:#ffffff; --shadow:0 10px 30px rgba(23,19,16,.10);
 }
 @media (prefers-color-scheme: dark){
-  :root{ --cream:#171310; --cream2:#211b14; --paper:#1d1812; --ink:#f5ecd7; --muted:#cbbd9a; --line:#3d3423; --card:#241e16; --shadow:0 10px 30px rgba(0,0,0,.45); }
+  :root{ --cream:#171310; --black:#171310; --cream2:#171310; --paper:#171310; --ink:#f5ecd7; --muted:#cbbd9a; --line:#3d3423; --card:#171310; --shadow:0 10px 30px rgba(0,0,0,.45); }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -31,7 +31,7 @@ header.site{background:var(--black);color:#fff}
 .brand small{display:block;font-weight:600;letter-spacing:.18em;font-size:10px;color:var(--gold2);text-transform:uppercase}
 nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;align-items:center}
 nav.main a{color:#f5ecd7;text-decoration:none;font-family:'Avenir Next',Avenir,sans-serif;font-size:14.5px;font-weight:600;padding:12px 11px;border-radius:8px}
-nav.main a:hover,nav.main a[aria-current="page"]{background:#241e16;color:var(--gold2)}
+nav.main a:hover,nav.main a[aria-current="page"]{background:#171310;color:var(--gold2)}
 nav.main a.donate{background:var(--gold);color:#171310;border-radius:8px;padding:12px 18px;margin-left:6px}
 nav.main a.donate:hover{background:var(--gold2);color:#171310}
 .housing-short{display:none}
@@ -108,12 +108,13 @@ ul.clean{padding-left:20px} ul.clean li{margin-bottom:8px}
 .men-chat-btn:hover{background:#f2bf49;color:#071b22}
 .men-chat-btn svg{width:22px;height:22px;flex:0 0 auto;fill:#071b22}
 @media (max-width:560px){.men-chat-btn{right:12px;bottom:12px;padding:11px 15px 11px 12px;font-size:14px}}
+html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
 </style>
 <style id="lg-center-all-text">body,body *{text-align:center !important} input,textarea,select{text-align:center !important} .btn{margin-left:auto !important;margin-right:auto !important} .cta-row{justify-content:center !important;align-items:center !important} header.site .topbar{flex-direction:column !important;justify-content:center !important} header.site nav.main{margin-left:0 !important;justify-content:center !important}</style>
 </head>
 <body>
 <style>
-.lg-sitehdr{position:relative;background:#07131a;border-bottom:2px solid #e5aa29;padding:0}
+.lg-sitehdr{position:relative;background:#171310;border-bottom:2px solid #e5aa29;padding:0}
 .lg-sitehdr .in{position:relative;max-width:none;margin:0;padding:0;display:flex;justify-content:center}
 .lg-sitehdr .lg-logo{width:100%;display:block}
 .lg-sitehdr .lg-logo img{width:100%;height:auto;display:block}
@@ -122,7 +123,7 @@ ul.clean{padding-left:20px} ul.clean li{margin-bottom:8px}
 .lg-menu{position:absolute;right:14px;top:10px;z-index:1000}
 .lg-menu-btn{background:#102a33;border:1px solid #e5aa29;border-radius:10px;padding:9px 12px;cursor:pointer;display:flex;flex-direction:column;gap:3px}
 .lg-menu-btn span{display:block;width:24px;height:2px;background:#f2bf49;border-radius:2px}
-.lg-menu-panel{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#0b2129;border:1px solid #e5aa29;border-radius:12px;min-width:230px;z-index:999;padding:8px 0;box-shadow:0 14px 34px rgba(0,0,0,.5);text-align:left}
+.lg-menu-panel{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#171310;border:1px solid #e5aa29;border-radius:12px;min-width:230px;z-index:999;padding:8px 0;box-shadow:0 14px 34px rgba(0,0,0,.5);text-align:left}
 .lg-menu-panel.open{display:block}
 .lg-menu-panel a{display:block;color:#fffaf0;text-decoration:none;font-family:Georgia,'Times New Roman',serif;font-size:1rem;padding:10px 20px}
 .lg-menu-panel a:hover{background:#102a33;color:#f2bf49} .lg-menu-panel a.lg-sub{padding-left:36px;font-size:.93rem;color:#e8dcc0}
@@ -501,7 +502,7 @@ ul.clean{padding-left:20px} ul.clean li{margin-bottom:8px}
   <div class="pagehead"><div class="wrap"><h1>Campaigns</h1><p>The efforts carrying the mission right now.</p></div></div>
   <section>
     <div class="wrap">
-      <style>.camp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:26px;padding:26px 0 10px}.camp-card{background:#141414;border:1px solid #3a3a3a;border-radius:12px;padding:16px;text-align:center}.camp-card img{width:100%;height:auto;border-radius:8px;display:block}.camp-textart{border:2px solid var(--gold);border-radius:8px;padding:34px 14px;color:var(--gold);font-size:1.5rem;font-weight:bold;letter-spacing:.5px;line-height:1.3}.camp-textart small{display:block;color:#f2bf49;font-size:.95rem;font-weight:normal;margin-top:8px;letter-spacing:0}.camp-card h3{color:#f2bf49;margin:14px 0 6px;font-size:1.2rem}.camp-card p{font-size:.97rem;margin-bottom:10px}</style>
+      <style>.camp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:26px;padding:26px 0 10px}.camp-card{background:#171310;border:1px solid #3a3a3a;border-radius:12px;padding:16px;text-align:center}.camp-card img{width:100%;height:auto;border-radius:8px;display:block}.camp-textart{border:2px solid var(--gold);border-radius:8px;padding:34px 14px;color:var(--gold);font-size:1.5rem;font-weight:bold;letter-spacing:.5px;line-height:1.3}.camp-textart small{display:block;color:#f2bf49;font-size:.95rem;font-weight:normal;margin-top:8px;letter-spacing:0}.camp-card h3{color:#f2bf49;margin:14px 0 6px;font-size:1.2rem}.camp-card p{font-size:.97rem;margin-bottom:10px}</style>
       <div class="camp-grid">
 
 <div class="camp-card">
@@ -645,7 +646,7 @@ ul.clean{padding-left:20px} ul.clean li{margin-bottom:8px}
   </section>
 </main>
 
-<style>.lg-support{border-top:2px solid #e5aa29;border-bottom:2px solid #e5aa29;background:#0b2129;padding:34px 20px;text-align:center}.lg-support h2{color:#d4af37;margin:0 0 10px}.lg-support p{margin:0 auto 14px;max-width:720px;color:#f7ead2}</style>
+<style>.lg-support{border-top:2px solid #e5aa29;border-bottom:2px solid #e5aa29;background:#171310;padding:34px 20px;text-align:center}.lg-support h2{color:#d4af37;margin:0 0 10px}.lg-support p{margin:0 auto 14px;max-width:720px;color:#f7ead2}</style>
 <div class="lg-support"><div class="wrap"><h2>Consider Supporting MEN Inc.</h2><p>MEN Inc. is a 501(c)(3) charitable organization. Your support helps put a home first, a trade in hand, and a mentor in the corner of the men we serve.</p><p style="margin-bottom:0"><a class="btn btn-gold" href="#campaigns" data-nav="campaigns">See Our Campaigns</a> <a class="btn btn-ghost" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener">Donate</a></p></div></div>
 <footer class="site">
   <div class="wrap">
