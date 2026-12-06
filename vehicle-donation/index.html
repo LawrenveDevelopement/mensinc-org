@@ -92,7 +92,7 @@
   <a href="https://forms.gle/Ti5XbHcpzc3xf9av9" target="_blank" rel="noopener"></a><img loading="lazy" decoding="async" class="poster" src="/assets/img-54bb01d1d9.jpg" alt="MEN Inc. mentor handing vehicle keys to students">
   <div class="cta">
     <a class="btn" href="tel:+12029469600">CALL (202) 946-9600</a>
-    <a class="btn dark" href="#register">REGISTER YOUR VEHICLE</a>
+    <a class="btn dark" href="https://forms.gle/Ti5XbHcpzc3xf9av9" target="_blank" rel="noopener">REGISTER YOUR VEHICLE</a>
   </div>
 
   <h2>What Your Vehicle Does Here</h2>
@@ -121,35 +121,8 @@
 
   <h2 id="register">Register Your Vehicle</h2>
   <p class="titlerule"><b>Title required:</b> MEN Inc. can only accept vehicles with a title. If you do not have the title, we cannot accept the vehicle.</p>
-  <form id="vehform">
-    <label for="name">YOUR FULL NAME</label>
-    <input id="name" type="text" autocomplete="name" required>
-    <label for="phone">PHONE</label>
-    <input id="phone" type="tel" autocomplete="tel" required>
-    <label for="email">EMAIL</label>
-    <input id="email" type="email" autocomplete="email">
-    <label for="address">MAILING ADDRESS</label>
-    <input id="address" type="text" autocomplete="street-address">
-    <label for="vehicle">VEHICLE — YEAR, MAKE, MODEL</label>
-    <input id="vehicle" type="text" placeholder="e.g., 2014 Ford Escape" required>
-    <label for="vin">VIN (IF YOU HAVE IT)</label>
-    <input id="vin" type="text">
-    <label for="miles">MILEAGE</label>
-    <input id="miles" type="text" inputmode="numeric">
-    <label for="cond">CONDITION</label>
-    <select id="cond"><option>Runs and drives</option><option>Runs, needs work</option><option>Does not run</option></select>
-    <label for="title">TITLE</label>
-    <select id="title"><option value="have">I have the title</option><option value="none">I do not have the title</option></select>
-    <div id="notitle">We can only accept vehicles with a title. Without it, we cannot transfer or accept the vehicle. If your title is lost, your state motor vehicle office can issue a replacement — once you have it in hand, register here and we will be glad to review your vehicle.</div>
-    <label for="lien">LIEN</label>
-    <select id="lien"><option>No lien</option><option>Lien released</option><option>Lien still on the vehicle</option></select>
-    <label for="loc">WHERE IS THE VEHICLE LOCATED?</label>
-    <input id="loc" type="text">
-    <label for="notes">ANYTHING ELSE WE SHOULD KNOW?</label>
-    <textarea id="notes" rows="3"></textarea>
-    <button type="submit">SEND TO MEN INC.</button>
-    <p style="font-size:13px;color:#555;">This opens an email to info@mensinc.org with your answers filled in — just press send. Prefer to talk? Call <a href="tel:+12029469600">(202) 946-9600</a>.</p>
-  </form>
+  <p style="text-align:center;margin:26px 0 6px"><a class="btn" href="https://forms.gle/Ti5XbHcpzc3xf9av9" target="_blank" rel="noopener" style="font-size:19px;padding:16px 34px">REGISTER YOUR VEHICLE — START THE INTAKE FORM</a></p>
+    <p style="font-size:13px;color:#555;text-align:center">The intake form takes about two minutes. Prefer to talk? Call <a href="tel:+12029469600">(202) 946-9600</a>.</p>
 
   <div class="faq">
     <h2>Questions</h2>
@@ -169,23 +142,7 @@
   <a href="/">mensinc.org</a> · <a href="/manifesto/">The Manifesto</a> · <a href="tel:+12029469600">(202) 946-9600</a> · <a href="mailto:info@mensinc.org">info@mensinc.org</a></div>
 <div class="footer-links" style="margin-top:10px;line-height:2;"><a href="/about/">About</a> &middot; <a href="/programs/">Programs</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/donate/">Donate</a> &middot; <a href="/building-fund/">Building Fund</a> &middot; <a href="/vehicle-donation/">Donate a Vehicle</a> &middot; <a href="/manifesto/">Manifesto</a> &middot; <a href="/privacy/">Privacy Policy</a></div>
 </div>
-<script>
-var t = document.getElementById('title');
-t.addEventListener('change', function () {
-  document.getElementById('notitle').style.display = (t.value === 'none') ? 'block' : 'none';
-});
-document.getElementById('vehform').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var v = function (id) { var el = document.getElementById(id); return el ? (el.value || '') : ''; };
-  var body = 'Name: ' + v('name') + '\nPhone: ' + v('phone') + '\nEmail: ' + v('email') +
-    '\nMailing address: ' + v('address') + '\nVehicle: ' + v('vehicle') + '\nVIN: ' + v('vin') +
-    '\nMileage: ' + v('miles') + '\nCondition: ' + v('cond') +
-    '\nTitle: ' + (v('title') === 'have' ? 'I have the title' : 'I do not have the title') +
-    '\nLien: ' + v('lien') + '\nVehicle location: ' + v('loc') + '\nNotes: ' + v('notes');
-  window.location.href = 'mailto:info@mensinc.org?subject=' +
-    encodeURIComponent('Vehicle registration — ' + v('vehicle')) + '&body=' + encodeURIComponent(body);
-});
-</script>
+
 <div style="text-align:center;margin:28px 0 34px 0;"><a class="btn nav-donate" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener noreferrer">Donate</a></div>
 
 <style>
