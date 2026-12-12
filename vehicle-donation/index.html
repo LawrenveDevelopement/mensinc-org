@@ -49,6 +49,16 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
     gtag('js', new Date());
     gtag('config', 'G-8EL2SN15GP');
   </script>
+  <script id="men-contact-click-tracking">
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+      if (!a || typeof gtag !== 'function') return;
+      gtag('event', a.getAttribute('href').indexOf('tel:') === 0 ? 'phone_click' : 'email_click', {
+        link_url: a.href,
+        link_text: (a.textContent || '').trim()
+      });
+    });
+  </script>
 </head>
 <body>
 <header class="lg-sitehdr"><div class="in"><a class="lg-logo" href="/"><img src="/assets/men-inc-logo-banner.jpg" alt="MEN Inc."></a>
