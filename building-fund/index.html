@@ -71,7 +71,7 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
 </style>
   <link rel="icon" type="image/png" href="/assets/men-inc-icon.png" />
   <link rel="apple-touch-icon" href="/assets/men-inc-icon-180.png" />
-<style id="lg-center-all-text">body,body *{text-align:center !important} input,textarea,select{text-align:center !important} .btn{margin-left:auto !important;margin-right:auto !important} .cta-row{justify-content:center !important;align-items:center !important}</style>
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-8EL2SN15GP"></script>
   <script>
@@ -92,48 +92,21 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
   </script>
 <link rel="canonical" href="https://mensinc.org/building-fund/"><meta property="og:type" content="website"><meta property="og:url" content="https://mensinc.org/building-fund/"><meta property="og:image" content="https://mensinc.org/assets/men-inc-banner-fullname.jpg"><meta name="twitter:card" content="summary_large_image">
 <style>.btn.ghost,.btn-ghost{color:#fff!important;border-color:#f5ecd7!important;background:transparent!important} main .btn.ghost,main .btn-ghost{color:#171310!important;border-color:#171310!important}</style>
-</head>
+<link rel="stylesheet" href="/assets/redesign.css"></head>
 <body>
-<style>
-.lg-sitehdr{position:relative;background:#171310;border-bottom:2px solid #e5aa29;padding:0}
-.lg-sitehdr .in{position:relative;max-width:none;margin:0;padding:0;display:flex;justify-content:center}
-.lg-sitehdr .lg-logo{width:100%;display:block}
-.lg-sitehdr .lg-logo img{width:100%;height:auto;display:block}
-.lg-sitehdr .lg-menu{position:absolute;right:20px;top:4px}
-@media(max-width:640px){.lg-sitehdr .lg-logo{width:100%}}
-</style>
-<header class="lg-sitehdr"><div class="in"><a class="lg-logo" href="/"><img src="/assets/men-inc-logo-banner.jpg" alt="MEN Inc."></a>
-<style>
-.lg-menu{position:absolute;right:14px;top:10px;z-index:1000}
-.lg-menu-btn{background:#102a33;border:1px solid #e5aa29;border-radius:10px;padding:9px 12px;cursor:pointer;display:flex;flex-direction:column;gap:3px}
-.lg-menu-btn span{display:block;width:24px;height:2px;background:#f2bf49;border-radius:2px}
-.lg-menu-panel{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#171310;border:1px solid #e5aa29;border-radius:12px;min-width:230px;z-index:999;padding:8px 0;box-shadow:0 14px 34px rgba(0,0,0,.5);text-align:left}
-.lg-menu-panel.open{display:block}
-.lg-menu-panel a{display:block;color:#fffaf0;text-decoration:none;font-family:Georgia,'Times New Roman',serif;font-size:1rem;padding:10px 20px}
-.lg-menu-panel a:hover{background:#102a33;color:#f2bf49} .lg-menu-panel a.lg-sub{padding-left:36px;font-size:.93rem;color:#e8dcc0}
-</style>
-<div class="lg-menu">
-<button class="lg-menu-btn" id="lgMenuBtn" aria-label="Menu" aria-expanded="false" aria-haspopup="true"><span></span><span></span><span></span><span></span></button>
-<div class="lg-menu-panel" id="lgMenuPanel">
-<a href="/vision/">Our Vision — the Campus</a>
-<a href="/about/">About</a>
-<a href="/">Home</a>
-<a href="https://forms.gle/UGVh1G4itwv9cWRZ9" target="_blank" rel="noopener">Intake — Start Here</a>
-<a href="/housing/">Transitional Housing</a>
-<a href="/programs/">Programs</a>
-<a class="lg-sub" href="/free-consultation/">Free Consultation</a>
-<a href="/campaigns/">Get Involved</a>
-<a class="lg-sub" href="/manifesto/">Manifesto</a>
-<a class="lg-sub" href="/contact/">Contact</a>
-<a href="/donate/">Donate</a>
-<a class="lg-sub" href="/building-fund/">Building Fund</a>
-<a class="lg-sub" href="/vehicle-donation/">Donate a Vehicle</a>
-</div>
-</div>
-<script>
-(function(){var b=document.getElementById('lgMenuBtn'),p=document.getElementById('lgMenuPanel');if(!b||!p)return;document.addEventListener('click',function(e){if(b.contains(e.target)){p.classList.toggle('open');b.setAttribute('aria-expanded',p.classList.contains('open'));}else if(!p.contains(e.target)){p.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
-</script>
-</div></header>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-head"><div class="head-row">
+<a class="brand" href="/" aria-label="MEN Inc. home"><img src="/assets/men-inc-icon.png" alt="" width="46" height="46"><span>MEN Inc.<small>Mens Empowerment Network</small></span></a>
+<nav class="main-nav" aria-label="Primary">
+<a href="/housing/">Housing</a><a href="/programs/">Programs</a><a href="/campaigns/">Get Involved</a><a href="/about/">About</a><a href="/contact/">Contact</a>
+</nav>
+<a class="head-phone" href="tel:+12029469600">(202) 946-9600</a>
+<div class="head-actions"><a class="btn btn-gold" href="https://forms.gle/UGVh1G4itwv9cWRZ9" target="_blank" rel="noopener">Start Intake</a><a class="btn btn-outline-light" href="/donate/">Donate</a>
+<div class="more"><button class="more-btn" id="moreBtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="morePanel" aria-label="More pages">☰ More</button>
+<nav class="more-panel" id="morePanel" aria-label="More pages">
+<a href="/housing/">Housing</a><a href="/programs/">Programs</a><a href="/campaigns/">Get Involved</a><a href="/about/">About</a><a href="/contact/">Contact</a>
+<a href="/vision/">Our Vision — the Campus</a><a href="/free-consultation/">Free Consultation</a><a href="/building-fund/">Building Fund</a><a href="/vehicle-donation/">Donate a Vehicle</a><a href="/manifesto/">Manifesto</a><a href="/privacy/">Privacy Policy</a> &middot; <a href="/accessibility/">Accessibility</a> &middot; <a href="/financial-transparency/">Financial Transparency</a><a href="/accessibility/">Accessibility</a><a href="/financial-transparency/">Financial Transparency</a><a href="https://mensinc.us7.list-manage.com/subscribe?u=c65f771d4e7d1fa47bb6e958e&amp;id=04f1fd1354" target="_blank" rel="noopener">Newsletter Signup</a><a href="tel:+12029469600">Call (202) 946-9600</a>
+</nav></div></div></div></header><main id="main">
 
 <header class="hero">
   <img loading="lazy" decoding="async" src="/assets/img-d2f72f5206.jpg" alt="Mens Empowerment Network Inc. — Building Fund">
@@ -142,7 +115,7 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
   <p class="addr">1300 Marion Barry Ave SE &bull; Washington, DC 20020 </p>
   <div><span class="fund-pill">OWN THE BUILDING. BUILD THE SCHOOL.</span></div>
   <p class="note" style="border:1px solid #e5aa29;border-radius:10px;padding:12px 16px">Building Fund gifts are received through our GoFundMe campaign — “Own the Building. Build the School.” The button below opens it.</p>
-<p class="center"><a class="btn" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund" target="_blank" rel="noopener">Give to the Building Fund</a></p>
+<p class="center"><a class="btn" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund" target="_blank" rel="noopener">Give — Building Fund (GoFundMe)</a></p>
   <p class="hero-tax">MEN Inc. is a recognized 501(c)(3) tax-exempt organization — contributions are tax-deductible to the extent allowed by law.</p>
 </header>
 <style>
@@ -226,7 +199,7 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
     <div class="p7-big">$6.2 MILLION</div>
     <p>To purchase, rehabilitate, and launch MEN Inc.&rsquo;s permanent home at 1300 Marion Barry Ave SE &mdash; carpentry school, mentorship hub, and family resource center under one roof.</p>
     <p>Building Fund gifts are tracked separately from working capital, and every gift is tax-deductible.</p>
-    <a class="p7-btn" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund">Give to the Building Fund</a>
+    <a class="p7-btn" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund">Give — Building Fund (GoFundMe)</a>
   </div>
 </section>
 <section>
@@ -242,7 +215,7 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
     <div class="tier"><div class="amt">$250K</div><div class="name">Workshop Namesake</div><p>Your name on the workshop itself — where every cohort will learn the trade.</p></div>
     <div class="tier"><div class="amt">$1M+</div><div class="name">Building Namesake</div><p>Name the building. A permanent landmark for the community.</p></div>
   </div>
-  <p class="center"><a class="btn" href="#pledge">Make a Non-Binding Pledge</a></p>
+  <p class="center"><a class="btn" href="#pledge">Make an Email Pledge (Non-Binding)</a></p>
 </section>
 
 <section>
@@ -252,14 +225,14 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
     <div class="fund-card building">
       <h3>Building Fund (this page)</h3>
       <p><strong>Purpose:</strong> acquiring and renovating 1300 Marion Barry Ave SE — the permanent home of the MEN Inc. Carpentry School.</p>
-      <p><strong>How to give:</strong> donate now through our secure online donation page — or make a pledge below and our team will contact you with giving instructions.</p>
-      <p><a class="btn" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund" target="_blank" rel="noopener">Give to the Building Fund</a> <a class="btn ghost" href="#pledge">Make a Pledge</a></p>
+      <p><strong>How to give:</strong> give now through our GoFundMe Building Fund campaign — or make an email pledge below and our team will contact you with giving instructions.</p>
+      <p><a class="btn" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund" target="_blank" rel="noopener">Give — Building Fund (GoFundMe)</a> <a class="btn ghost" href="#pledge">Email Pledge</a></p>
     </div>
     <div class="fund-card working">
       <h3>Working Capital Fund (separate)</h3>
       <p><strong>Purpose:</strong> $25,000 for tools, materials, participant stipends and transportation support, and launching the first cohort — the operating fuel, not the building.</p>
-      <p><strong>How to give:</strong> through our secure Stripe donation page for general and working-capital support.</p>
-      <p><a class="btn ghost" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener">Give to Working Capital</a></p>
+      <p><strong>How to give:</strong> through Stripe for general operating and working-capital support. This is a separate lane from the GoFundMe Building Fund.</p>
+      <p><a class="btn ghost" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener">Donate — Operating (Stripe)</a></p>
     </div>
   </div>
   <p class="disclaimer">The Building Fund and the Working Capital Fund are tracked separately. A gift to one is never counted toward the other.</p>
@@ -271,11 +244,11 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
   <div class="help-list">
     <div class="help-item">
       <h3>Share the campaign</h3>
-      <p>Send our <a href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund" target="_blank" rel="noopener" style="color:#d4af37;">Give to the Building Fund</a> to one person who believes in our communities. Sharing is free and it works.</p>
+      <p>Send our <a href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund" target="_blank" rel="noopener" style="color:#d4af37;">Give — Building Fund (GoFundMe)</a> to one person who believes in our communities. Sharing is free and it works.</p>
     </div>
     <div class="help-item">
       <h3>Make a pledge</h3>
-      <p>Not ready to give today? <a href="#pledge" style="color:#d4af37;">Make a non-binding pledge</a> — our team will follow up with giving instructions when the acquisition financing is structured. You decide then.</p>
+      <p>Not ready to give today? <a href="#pledge" style="color:#d4af37;">Make a non-binding email pledge</a> — our team will follow up with giving instructions when the acquisition financing is structured. You decide then.</p>
     </div>
     <div class="help-item">
       <h3>Talk to us</h3>
@@ -293,7 +266,7 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
   <details><summary>Who runs MEN Inc.?</summary><p>President: Lawrence E. Grayson Sr. &bull; Vice President: Winston Harrison &bull; Secretary: Tammy Peterson.</p></details>
   <details><summary>How do I contact you?</summary><p>Email: <a href="mailto:info@mensinc.org" style="color:#d4af37;">info@mensinc.org</a> &bull; Phone: (202) 946-9600</p></details>
   <details><summary>Why is the goal $6.2 million?</summary><p>The goal covers the complete vision: acquiring 1300 Marion Barry Ave SE ($2,750,272), rehabilitating the 1927 building into a modern training facility, and funding the school's launch — instructors, tools, materials, and cohort stipends. It is a planning estimate; the rehab budget will be finalized after a professional walkthrough.</p></details>
-  <details><summary>Where does my donation go right now?</summary><p>Building Fund gifts are collected through our GoFundMe Building Fund campaign. General and Working Capital gifts are collected securely through Stripe. The two funds are tracked separately.</p></details>
+  <details><summary>Where does my donation go right now?</summary><p>Building Fund gifts are collected through our GoFundMe Building Fund campaign. General operating and working-capital gifts are collected through Stripe. The two funds are tracked separately.</p></details>
 </section>
 
 
@@ -303,21 +276,21 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
     <h2>Three ways to help us own the building.</h2>
     <div class="p7-steps">
       <div class="p7-step"><div class="p7-snum">01</div><h3>Volunteer</h3><p>Give your time and your trade to the programs this building will house.</p><p><a class="p7-link" href="/programs/#mentors">Volunteer with MEN Inc. &rarr;</a></p></div>
-      <div class="p7-step"><div class="p7-snum">02</div><h3>Spread the Word</h3><p>Share the campaign with five people who believe our communities deserve this.</p><p><a class="p7-link" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund">Give to the Building Fund</a></p></div>
-      <div class="p7-step"><div class="p7-snum">03</div><h3>Donate Now</h3><p>Put your name on the build with a tax-deductible gift at any level.</p><p><a class="p7-link" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund">Give to the Building Fund</a></p></div>
+      <div class="p7-step"><div class="p7-snum">02</div><h3>Spread the Word</h3><p>Share the campaign with five people who believe our communities deserve this.</p><p><a class="p7-link" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund">Give — Building Fund (GoFundMe)</a></p></div>
+      <div class="p7-step"><div class="p7-snum">03</div><h3>Donate Now</h3><p>Put your name on the build with a tax-deductible gift at any level.</p><p><a class="p7-link" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund">Give — Building Fund (GoFundMe)</a></p></div>
     </div>
   </div>
 </section>
 <section class="closing" aria-label="Donate or pledge">
   <h2>Own the Building. Build the School.</h2>
   <p>Every gift moves dirt — and every share moves the campaign. The young men we serve are ready to build. Help them start.</p>
-  <p><a class="btn" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund" target="_blank" rel="noopener">Give to the Building Fund</a>
-  <a class="btn ghost" href="#pledge">Make a Non-Binding Pledge</a></p>
+  <p><a class="btn" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund" target="_blank" rel="noopener">Give — Building Fund (GoFundMe)</a>
+  <a class="btn ghost" href="#pledge">Make an Email Pledge (Non-Binding)</a></p>
 </section>
 
 <section id="pledge">
-  <h2>Make a Pledge</h2>
-  <p>Fill this out and it opens your email app with your pledge ready to send to our team. No payment is collected here.</p>
+  <h2>Email Pledge</h2>
+  <p><strong>No online pledge form yet:</strong> this form opens your email app with your pledge ready to send to info@mensinc.org. Nothing is submitted until you press send in your email app, and no payment is collected here.</p>
   <form class="pledge" id="pledgeForm">
     <label for="pname">Full name</label>
     <input id="pname" name="name" type="text" required placeholder="Your name">
@@ -339,23 +312,23 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
     </select>
     <label for="pnotes">Notes (optional)</label>
     <textarea id="pnotes" name="notes" rows="3" placeholder="Anything we should know — e.g. giving as a company, in honor of someone..."></textarea>
-    <button class="btn" type="submit">Send My Pledge</button>
+    <button class="btn" type="submit">Open Email to Send Pledge</button>
     <p class="disclaimer">Submitting opens your email with a pre-filled pledge message to info@mensinc.org. Pledges are non-binding.</p>
   </form>
 </section>
 
 </div>
 
-<div style="text-align:center;margin:6px 0 26px 0;"><a class="btn" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund" target="_blank" rel="noopener">Give to the Building Fund</a></div>
+<div style="text-align:center;margin:6px 0 26px 0;"><a class="btn" href="https://www.gofundme.com/f/own-the-building-build-the-school-men-inc-building-fund" target="_blank" rel="noopener">Give — Building Fund (GoFundMe)</a></div>
 <style>.lg-support-sa{border-top:2px solid #e5aa29;border-bottom:2px solid #e5aa29;background:#171310;padding:34px 20px;text-align:center}.lg-support-sa h2{color:#d4af37;margin:0 0 10px}.lg-support-sa p{margin:0 auto 14px;max-width:720px;color:#f7ead2}</style>
-<section class="lg-support-sa"><h2>Consider Supporting MEN Inc.</h2><p>MEN Inc. is a 501(c)(3) charitable organization. Your support helps put a home first, a trade in hand, and a mentor in the corner of the men we serve.</p><p style="margin-bottom:0"><a class="btn" href="/campaigns/">See Our Campaigns</a> <a class="btn ghost" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener">Donate</a></p></section>
+</main><section class="lg-support-sa"><h2>Consider Supporting MEN Inc.</h2><p>MEN Inc. is a 501(c)(3) charitable organization. Your support helps put a home first, a trade in hand, and a mentor in the corner of the men we serve.</p><p style="margin-bottom:0"><a class="btn" href="/campaigns/">See Our Campaigns</a> <a class="btn ghost" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener">Donate — Operating (Stripe)</a></p></section>
 <footer>
   <p><strong style="color:#d4af37;">Mens Empowerment Network Inc.</strong></p>
   <p>(202) 946-9600</p>
   <p>Mens Empowerment Network Inc. &middot; Washington, D.C. &middot; Donations are tax-deductible to the extent allowed by law.</p>
   <p><a href="mailto:info@mensinc.org">info@mensinc.org</a> &bull; <a href="https://mensinc.org/" target="_blank" rel="noopener">mensinc.org</a></p>
   <p class="disclaimer">MEN Inc. is recognized by the IRS as a tax-exempt nonprofit organization under Section 501(c)(3) of the Internal Revenue Code. Contributions are tax-deductible to the extent allowed by law.<br>Building Fund and Working Capital Fund are tracked as separate funds.</p>
-<p class="footer-links"><a href="/about/">About</a> &middot; <a href="/programs/">Programs</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/donate/">Donate</a> &middot; <a href="/building-fund/">Building Fund</a> &middot; <a href="/vehicle-donation/">Donate a Vehicle</a> &middot; <a href="/manifesto/">Manifesto</a> &middot; <a href="/privacy/">Privacy Policy</a></p>
+<p class="footer-links"><a href="/about/">About</a> &middot; <a href="/programs/">Programs</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/donate/">Donate</a> &middot; <a href="/building-fund/">Building Fund</a> &middot; <a href="/vehicle-donation/">Donate a Vehicle</a> &middot; <a href="/manifesto/">Manifesto</a> &middot; <a href="/privacy/">Privacy Policy</a> &middot; <a href="/accessibility/">Accessibility</a> &middot; <a href="/financial-transparency/">Financial Transparency</a></p>
 </footer>
 
 <script>
@@ -379,6 +352,6 @@ document.getElementById('pledgeForm').addEventListener('submit', function(e){
 @media (max-width:560px){.men-chat-btn{right:12px;bottom:12px;padding:11px 15px 11px 12px;font-size:14px}}
 </style>
 <a class="men-chat-btn" href="https://m.me/61595077410564" target="_blank" rel="noopener" aria-label="Chat with MEN Inc. on Messenger"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.001 11.639C.001 4.949 5.241 0 12.001 0S24 4.95 24 11.639c0 6.689-5.24 11.638-12 11.638-1.21 0-2.38-.16-3.47-.46a.96.96 0 00-.64.05l-2.39 1.05a.96.96 0 01-1.35-.85l-.07-2.14a.97.97 0 00-.32-.68A11.39 11.389 0 01.002 11.64zm8.32-2.19l-3.52 5.6c-.35.53.32 1.139.82.75l3.79-2.87c.26-.2.6-.2.87 0l2.8 2.1c.84.63 2.04.4 2.6-.48l3.52-5.6c.35-.53-.32-1.13-.82-.75l-3.79 2.87c-.25.2-.6.2-.86 0l-2.8-2.1a1.8 1.8 0 00-2.61.48z"/></svg>Chat with us</a>
-</body>
+<script src="/assets/redesign.js" defer></script></body>
 </html>
 <script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="791abb71-46f0-4e98-b8e2-d6ebddbca996" data-app-host="app.netlify.com" data-account-tier="free"></script>
