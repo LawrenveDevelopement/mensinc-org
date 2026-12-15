@@ -50,9 +50,9 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
   </script>
   <script id="men-contact-click-tracking">
     document.addEventListener('click', function (e) {
-      var a = e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+      var a = e.target.closest('a[href^="tel:"], a[href^="mailto:"], a[href*="buy.stripe.com"], a[href*="donate.stripe.com"], a[href*="gofundme.com"]');
       if (!a || typeof gtag !== 'function') return;
-      gtag('event', a.getAttribute('href').indexOf('tel:') === 0 ? 'phone_click' : 'email_click', {
+      gtag('event', a.getAttribute('href').indexOf('tel:') === 0 ? 'phone_click' : a.getAttribute('href').indexOf('mailto:') === 0 ? 'email_click' : 'donate_click', {
         link_url: a.href,
         link_text: (a.textContent || '').trim()
       });
@@ -77,12 +77,12 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
 </nav></div></div></div></header>
 <header class="page"><p class="status">Our Mission</p><h1>Builders Circle</h1><p class="tag">A Home First. Then a Trade. Then a Life Rebuilt.</p><p>MEN Inc. serves all young men, no matter the location, through housing readiness, mentorship, carpentry training, employment, and entrepreneurship. <strong>No beds are open yet</strong> — monthly gifts build the place and pathway responsibly before the first young man walks through the door.</p></header>
 <main id="main" class="wrap"><figure style="margin:24px auto;max-width:720px"><img src="/assets/men-builders-circle.webp" alt="MEN Inc. Builders Circle — men framing a home together" width="1122" height="1402" style="width:100%;height:auto;border-radius:14px"></figure>
-<section><h2>Give monthly — choose your level</h2><p>Operating gifts are collected securely through <strong>Stripe</strong>. Choose monthly at checkout. Cancel anytime through Stripe or contact info@mensinc.org.</p>
+<section><h2>Give monthly — choose your level</h2><p>Operating gifts are collected securely through <strong>Stripe</strong>. Each level opens its own secure Stripe monthly checkout. Cancel anytime through Stripe or contact info@mensinc.org.</p>
 <div class="give-grid">
-<div class="give-card"><h3>$15 / month</h3><p>$180 a year toward mentor contact, transport, and stability support.</p><a class="btn" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener">Join at $15/mo</a></div>
-<div class="give-card gold"><p class="status">Most chosen</p><h3>$25 / month</h3><p>$300 a year toward mentorship, tools, training, and transport.</p><a class="btn" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener">Join at $25/mo</a></div>
-<div class="give-card"><h3>$50 / month</h3><p>$600 a year strengthening training, case support, and housing readiness.</p><a class="btn" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener">Join at $50/mo</a></div>
-<div class="give-card"><h3>$100 / month</h3><p>$1,200 a year as a founding Builder across all four buckets.</p><a class="btn" href="https://donate.stripe.com/dRm00b9eL7BVaDPfLcffy00" target="_blank" rel="noopener">Join at $100/mo</a></div>
+<div class="give-card"><h3>$15 / month</h3><p>$180 a year toward mentor contact, transport, and stability support.</p><a class="btn" href="https://buy.stripe.com/fZudR1bmTe0jeU5cz0ffy01" target="_blank" rel="noopener">Join at $15/mo</a></div>
+<div class="give-card gold"><p class="status">Most chosen</p><h3>$25 / month</h3><p>$300 a year toward mentorship, tools, training, and transport.</p><a class="btn" href="https://buy.stripe.com/14A28jcqXe0jdQ18iKffy02" target="_blank" rel="noopener">Join at $25/mo</a></div>
+<div class="give-card"><h3>$50 / month</h3><p>$600 a year strengthening training, case support, and housing readiness.</p><a class="btn" href="https://buy.stripe.com/eVq14f0If6xR27jdD4ffy03" target="_blank" rel="noopener">Join at $50/mo</a></div>
+<div class="give-card"><h3>$100 / month</h3><p>$1,200 a year as a founding Builder across all four buckets.</p><a class="btn" href="https://buy.stripe.com/dRmbITgHd4pJcLXbuWffy04" target="_blank" rel="noopener">Join at $100/mo</a></div>
 </div><p class="small">Designations are pooled for operating use across the buckets below unless a written restricted-gift agreement is made. Amounts illustrate annual value, not a guaranteed purchase for one person.</p></section>
 <section><h2>Four buckets your monthly gift builds</h2><div class="give-grid">
 <div class="give-card"><h3>Mentor &amp; Case</h3><p>Consistent mentors, intake, goal plans, and follow-through.</p></div>
