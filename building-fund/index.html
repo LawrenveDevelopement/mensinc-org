@@ -82,9 +82,9 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
   </script>
   <script id="men-contact-click-tracking">
     document.addEventListener('click', function (e) {
-      var a = e.target.closest('a[href^="tel:"],a[href^="mailto:"],a[href*="donate.stripe.com"],a[href*="gofundme.com"],a[href*="forms.gle"]');
+      var a = e.target.closest('a[href^="tel:"],a[href^="mailto:"],a[href*="buy.stripe.com"],a[href*="donate.stripe.com"],a[href*="gofundme.com"],a[href*="forms.gle"]');
       if (!a || typeof gtag !== 'function') return;
-      gtag('event', a.href.indexOf('tel:')===0?'phone_click':a.href.indexOf('mailto:')===0?'email_click':a.href.indexOf('forms.gle')>-1?'intake_click':'donate_click', {
+      gtag('event', a.href.indexOf('tel:')===0?'phone_click':a.href.indexOf('mailto:')===0?'email_click':a.href.indexOf('forms.gle')>-1?'intake_click':'donation_click', {
         link_url: a.href,
         link_text: (a.textContent || '').trim()
       });

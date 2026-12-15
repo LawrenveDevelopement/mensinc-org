@@ -52,7 +52,7 @@ html,body{overflow-x:hidden}img,video,iframe,table{max-width:100%}
     document.addEventListener('click', function (e) {
       var a = e.target.closest('a[href^="tel:"], a[href^="mailto:"], a[href*="buy.stripe.com"], a[href*="donate.stripe.com"], a[href*="gofundme.com"]');
       if (!a || typeof gtag !== 'function') return;
-      gtag('event', a.getAttribute('href').indexOf('tel:') === 0 ? 'phone_click' : a.getAttribute('href').indexOf('mailto:') === 0 ? 'email_click' : 'donate_click', {
+      gtag('event', a.getAttribute('href').indexOf('tel:') === 0 ? 'phone_click' : a.getAttribute('href').indexOf('mailto:') === 0 ? 'email_click' : 'donation_click', {
         link_url: a.href,
         link_text: (a.textContent || '').trim()
       });
