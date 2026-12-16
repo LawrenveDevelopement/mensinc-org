@@ -35,7 +35,7 @@ Emergency: call <a href="tel:911">911</a>. Mental-health crisis: call/text <a hr
 <div><b>3. DOES Assessment</b><span>American Job Center checks workforce/training eligibility and next steps.</span></div>
 <div><b>4. Pathway</b><span>Housing stability, UDC/SOME/DCIA/GED/apprenticeship, work, leadership.</span></div>
 </div>
-<div class="notice"><strong>Privacy:</strong> Do not enter a full Social Security number, bank information, passwords, or detailed medical records. MEN uses this intake to contact you, schedule orientation/assessment, and—only with your consent—coordinate referrals. Submitting opens your email app addressed to info@mensinc.org; nothing is sent until you press Send. You can also copy or print the completed intake.</div>
+<div class="notice"><strong>Privacy:</strong> Do not enter a full Social Security number, bank information, passwords, or detailed medical records. MEN uses this intake to contact you, schedule orientation/assessment, and—only with your consent—coordinate referrals. Submitting opens MEN Inc.'s secure Google intake form; your completed intake is delivered automatically to MEN Inc. and logged in the intake tracker. You can also copy or print this page.</div>
 
 <form class="intake" id="intake-form">
 <fieldset><legend>1. Who you are</legend><div class="grid2">
@@ -162,14 +162,14 @@ Emergency: call <a href="tel:911">911</a>. Mental-health crisis: call/text <a hr
 <div class="field"><label for="anythingElse">Anything else MEN should know?</label><textarea id="anythingElse" name="Anything else"></textarea></div>
 </fieldset>
 
-<div class="field"><label>Intake summary preview</label><div class="summary" id="summary">Complete the form, then choose Email Intake, Copy Intake, or Print.</div></div>
+<div class="field"><label>Intake summary preview</label><div class="summary" id="summary">Complete the form, then choose Submit Intake, Copy Intake, or Print.</div></div>
 <div class="actions">
-<button class="btn btn-gold" type="submit">Email Intake to MEN Inc.</button>
+<button class="btn btn-gold" type="submit">Submit Intake to MEN Inc.</button>
 <button class="btn btn-outline" type="button" id="copyBtn">Copy Intake</button>
 <button class="btn btn-outline" type="button" id="printBtn">Print / Save PDF</button>
 <a class="btn btn-outline" href="tel:+12029469600">Call MEN Inc.</a>
 </div>
-<p class="hint">Email opens your email app addressed to info@mensinc.org. Press Send there to submit. If email does not open, copy the intake and text/call (202) 946-9600.</p>
+<p class="hint">Submit opens the official MEN Inc. Google intake form in a new tab. Complete and submit there for automatic delivery and tracking. If it does not open, copy the intake and text/call (202) 946-9600.</p>
 </form>
 </div></section>
 </main>
@@ -192,7 +192,7 @@ Emergency: call <a href="tel:911">911</a>. Mental-health crisis: call/text <a hr
  }
  function refresh(){summary.textContent=build();}
  form.addEventListener('input',refresh);form.addEventListener('change',refresh);refresh();
- form.addEventListener('submit',function(e){e.preventDefault();if(!form.reportValidity())return;var body=build();summary.textContent=body;if(typeof gtag==='function')gtag('event','intake_submit',{method:'email'});window.location.href='mailto:info@mensinc.org?subject='+encodeURIComponent('MEN Inc. Intake — Assessment & Orientation — '+(document.getElementById('fullName').value||'New Intake'))+'&body='+encodeURIComponent(body);});
+ form.addEventListener('submit',function(e){e.preventDefault();if(!form.reportValidity())return;var body=build();summary.textContent=body;if(typeof gtag==='function')gtag('event','intake_submit',{method:'google_form'});window.open('https://docs.google.com/forms/d/e/1FAIpQLSeSNZ3hVIop3daM1dljr-CSX9cxKoz1H8wpbvQEKz9iNfagUg/viewform','_blank','noopener');});
  document.getElementById('copyBtn').addEventListener('click',function(){var body=build();summary.textContent=body;navigator.clipboard.writeText(body).then(function(){alert('Intake copied. Paste it into email or text to MEN Inc.');});});
  document.getElementById('printBtn').addEventListener('click',function(){summary.textContent=build();window.print();});
 })();
