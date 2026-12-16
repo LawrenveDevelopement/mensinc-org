@@ -184,9 +184,9 @@ Emergency: call <a href="tel:911">911</a>. Mental-health crisis: call/text <a hr
  var form=document.getElementById('intake-form'),summary=document.getElementById('summary');
  document.getElementById('signatureDate').value=new Date().toISOString().slice(0,10);
  function build(){
-  var data=new FormData(form),lines=['MEN INC. INTAKE — ASSESSMENT & ORIENTATION','Submitted: '+new Date().toLocaleString(),''];
+  var data=new FormData(form),lines=['MEN INC. INTAKE — ASSESSMENT & ORIENTATION','Prepared: '+new Date().toLocaleString(),''];
   var seen={};
-  data.forEach(function(value,key){if(!String(value).trim())return;if(seen[key]){lines[seen[key]]+=', '+value;}else{seen[key]=lines.length;lines.push(key+': '+value);}});
+  data.forEach(function(value,key){if(!String(value).trim()||String(value).trim()==='Select')return;if(seen[key]){lines[seen[key]]+=', '+value;}else{seen[key]=lines.length;lines.push(key+': '+value);}});
   lines.push('','Next step requested: MEN follow-up for Foundations Orientation + DOES assessment + housing/training pathway.');
   return lines.join('\n');
  }
