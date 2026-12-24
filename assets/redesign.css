@@ -40,7 +40,7 @@ section.block{padding:52px 0}section.alt{background:#f3e9d2}section.dark{backgro
 .open-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.open-item{background:#fff;border-top:5px solid var(--gold);border-radius:10px;padding:16px;box-shadow:0 6px 18px rgba(0,0,0,.07)}.open-item b{font-family:Arial,sans-serif;display:block}.open-item span{font-size:14px;color:var(--muted)}
 .path{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;counter-reset:step}.path div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 13px}.path b{font-family:Arial,sans-serif;display:block}.path span{font-size:13.5px;color:var(--muted)}.path i{font:800 22px Arial,sans-serif;color:var(--gold-dark);font-style:normal}
 .lane{border-width:2px}.lane.gold{border-color:var(--gold)}.lane .processor{font:800 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-dark)}
-.partners{display:flex;flex-wrap:wrap;gap:28px;align-items:center}.partners a{display:inline-flex;align-items:center;min-height:64px}.partners img{max-height:76px;width:auto;max-width:190px;object-fit:contain}
+.partners{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:center;text-align:center}.partners a{display:inline-flex;align-items:center;min-height:64px}.partners img{max-height:76px;width:auto;max-width:190px;object-fit:contain}
 .contact-band{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:start}address{font-style:normal;font-size:18px}
 footer.site{background:#171310;color:#e8dcc0;padding:44px 0 28px}footer.site a{color:#f3e9d2;display:inline-flex;align-items:center;min-height:44px;padding:6px 10px 6px 0}footer.site h2{font-size:16px;color:#fff;letter-spacing:.08em;text-transform:uppercase}.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.foot-base{border-top:1px solid #4a3f2a;margin-top:28px;padding-top:18px;font-size:14px}
 .note{color:var(--muted);font-size:14.5px}.dark .note{color:#d9cdaa}
@@ -61,3 +61,7 @@ main h1,main h2,main h3{color:var(--ink)!important}section.dark h2,section.dark 
 /* Dec17 center homepage hero */
 main .hero-center,main .hero-center p,main .hero-center h1{text-align:center!important}.hero-center .lede{margin-left:auto;margin-right:auto}.hero-center .cta-row{justify-content:center}.hero-center .status-pill{justify-content:center;text-align:center}
 .partners figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px;max-width:200px;text-align:center}.partners figcaption{font:600 13px/1.35 Arial,sans-serif;color:#444}.partners .logo-dark{background:#002855;border-radius:12px;padding:12px 16px}
+
+section[aria-labelledby="about"] .wrap{text-align:center}section[aria-labelledby="about"] .lede{margin-left:auto;margin-right:auto}
+section[aria-labelledby="about"] h2,section[aria-labelledby="about"] p,section[aria-labelledby="about"] .eyebrow{text-align:center}
+main .center h2{text-align:center!important}main .center .lede{margin-left:auto;margin-right:auto}
